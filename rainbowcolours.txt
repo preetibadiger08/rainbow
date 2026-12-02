@@ -1,2 +1,6 @@
 Red is the colour
 blue is also one colour 
+black
+green
+white
+
