@@ -1,1 +1,2 @@
-Red is the colour 
+Red is the colour
+blue is also one colour 
