@@ -1,4 +1,7 @@
 Red is the colour
 blue is also one colour 
 yellow is colour
+black
+green
+white
 
