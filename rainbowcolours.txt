@@ -4,5 +4,10 @@ yellow is colour
 black
 green
 white
+HEAD
 yellow
 orange
+orange
+purple
+violet
+feature
