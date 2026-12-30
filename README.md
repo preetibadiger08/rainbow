@@ -1,1 +1,1 @@
-This project demonstrates distributed version control.
+# Rainbow Project
